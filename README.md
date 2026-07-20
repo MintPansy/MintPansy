@@ -23,7 +23,7 @@ Product-minded Developer → Aspiring AI Product Manager
 
 ## Selected Projects
 
-### 🛡️ Voice Shield (피싱안전교실)
+### 🛡️ 피싱안전교실 (Voice Shield)
 **Product Manager | AI 기반 보이스피싱 예방 학습 플랫폼**
 
 - 사용자 문제 정의 및 요구사항 분석
