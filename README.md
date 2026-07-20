@@ -21,7 +21,7 @@ Product-minded developer → aspiring PM
   - 팀 커뮤니케이션·일정 관리 등 리더 역할 수행  
   → 팀 프로젝트에서 실행력과 협업 경험을 쌓은 서비스
 
-- **Makkim** – (PM 중심 프로젝트)  
+- **피싱안전교실** – (PM 중심 프로젝트)  
   _Product Management_  
   - 문제 정의, 요구사항·우선순위 정리  
   - 브리핑/워크숍으로 팀 정렬, GitHub 협업 베이스 설계  
@@ -47,5 +47,5 @@ Product-minded developer → aspiring PM
 
 ## Contact
 
-- Email: goni1653@hufs.ac.kr
-- Portfolio: https://gamma.app/docs/Product-minded-Product-Manager--ej7ocx7e5byzyet
+- Email: goni1653@naver.com
+- Portfolio: https://gamma.app/docs/AI-Product-Manager-Portfolio--lvys26cyxiyjn9q
