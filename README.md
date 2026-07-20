@@ -36,6 +36,8 @@ Product-minded Developer → Aspiring AI Product Manager
 ---
 
 ### 📋 Sossbar
+<img width="576" height="144" alt="9I5lCoOPAW-i-9xW" src="https://github.com/user-attachments/assets/f89b7153-d68b-4646-b25f-9b4ca758e5fa" />
+
 **Team Leader · Frontend | 웹 기반 팀 협업 플랫폼**
 
 - 프론트엔드 구현 및 컴포넌트 아키텍처 설계
@@ -48,6 +50,8 @@ Product-minded Developer → Aspiring AI Product Manager
 ---
 
 ### 📚 ScholarDot
+<img width="664" height="176" alt="zUxNeRo5Y21R4E-u" src="https://github.com/user-attachments/assets/134f96c8-8848-4ea2-845e-7b5d2dbf2e4e" />
+
 **Full-stack Developer | AI 기반 영어 논문 읽기 서비스**
 
 - 영어 논문 독해의 어려움을 해결하기 위한 서비스 기획
