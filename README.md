@@ -89,7 +89,7 @@ goni1653@naver.com
 💼 Portfolio  
 https://gamma.app/docs/AI-Product-Manager-Portfolio--lvys26cyxiyjn9q
 
-🐙 GitHub  
+🐈‍⬛ GitHub  
 https://github.com/MintPansy
 
 ---
