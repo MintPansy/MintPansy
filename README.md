@@ -91,9 +91,6 @@ Git · GitHub · Notion · Figma
 📧 Email  
 goni1653@naver.com
 
-💼 Portfolio  
-https://gamma.app/docs/AI-Development-and-Product-Portfolio-xxxxxxxx
-
 🐈 GitHub  
 https://github.com/MintPansy
 
